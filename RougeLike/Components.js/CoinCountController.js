@@ -139,6 +139,10 @@ class CoinCountController extends Component {
                         }
                     }
 
+                    if (item == "Pickle"){
+                        this.cointCount += 10 * mustard
+                    }
+
                     if (item == "Bacon") {
                         this.coinCount += 5 * mustard
                     }
@@ -188,7 +192,18 @@ class CoinCountController extends Component {
             this.nextDayLabel = instantiate(new ContinueTextLabel(), this.transform.position.clone().plus(new Vector2(0, 315)))
 
             this.nextDayLabel.getComponent(TextLabel).text = "Day " + (Globals.day + 1)
+            
+
             this.nextDayLabel.getComponent(TextLabel).font = "48px VT323"
+
+            if (Globals.day % 7 ==6){
+                this.nextDayLabel.getComponent(TextLabel).text = "Next Week "
+                this.nextDayLabel.getComponent(TextLabel).font = "38px VT323 "
+                this.nextDayLabel.getComponent(TextLabel).baseline = "center"
+                
+
+                
+            }
 
 
 

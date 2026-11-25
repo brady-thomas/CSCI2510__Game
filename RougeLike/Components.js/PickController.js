@@ -2,17 +2,38 @@ class PickController extends Component{
 
     start(){
 
-        const randChoice = Math.floor(Math.random() * Globals.currentToppings.length)
-        if (Globals.day != 1 && Math.random() < 0.5){
+        const rarityRandom = Math.random() * (Globals.week + 2)
+
+        if(rarityRandom > 4)
+            this.rarity = "epic"
+        else if(rarityRandom > 2.5)
+            this.rarity = "rare"
+        else if(rarityRandom > 1.2)
+            this.rarity = "uncommon"
+        else
+            this.rarity = "common"
+
+        
+        
+
+        
+        if (this.rarity == "common" || Globals.day == 1){
+            const randChoice = Math.floor(Math.random() * Globals.currentToppings.length)
+            this.choice = Globals.currentToppings[randChoice]
+            this.choiceString = Globals.currentToppingsString[randChoice]
+            this.choiceDescription = Globals.descriptionsDict[this.choiceString]
+            
+        }
+
+        else if(this.rarity == "uncommon"){
             const uncommonChoice = Math.floor(Math.random() * Globals.unCommonToppings.length)
             this.choice = Globals.unCommonToppings[uncommonChoice]
             this.choiceString = Globals.unCommonToppingsString[uncommonChoice]
             this.choiceDescription = "Uncommon: " + Globals.descriptionsDict[this.choiceString]
         }
-        else{
-            this.choice = Globals.currentToppings[randChoice]
-            this.choiceString = Globals.currentToppingsString[randChoice]
-            this.choiceDescription = Globals.descriptionsDict[this.choiceString]
+        else if (this.rarity == "rare"){
+            
+
         }
 
         this.choiceDouble = false
@@ -25,7 +46,7 @@ class PickController extends Component{
         }
         else{
 
-            console.log("choice double")
+            //console.log("choice double")
             this.choiceDouble = true
             
 
@@ -88,7 +109,7 @@ class PickController extends Component{
         if (this.choiceString == "Bacon"){
             this.choiceClick.getComponent(Polygon).transform.scale = new Vector2(2.5, 1.2)
         }
-        if (this.choiceString == "Ranch" || this.choiceString == "Mustard" || this.choiceString == "Salami"){
+        if (this.choiceString == "Ranch" || this.choiceString == "Mustard" || this.choiceString == "Salami" || this.choiceString == "Pickle"){
             this.choiceClick.getComponent(Polygon).transform.scale = new Vector2(1.5, 2)
         }
        
@@ -151,7 +172,7 @@ class PickController extends Component{
             if (this.choiceString == "Bacon"){
                 this.choiceClick.getComponent(Polygon).transform.scale = new Vector2(3, 2.8)
             }
-            if (this.choiceString == "Ranch" || this.choiceString == "Mustard" || this.choiceString == "Salami"){
+            if (this.choiceString == "Ranch" || this.choiceString == "Mustard" || this.choiceString == "Salami" || this.choiceString == "Pickle"){
                 this.choiceClick.getComponent(Polygon).transform.scale = new Vector2(1.8, 2.3)
             }
 
@@ -174,6 +195,6 @@ class PickController extends Component{
 
     }       
 
-1
+
 
 }

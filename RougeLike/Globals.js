@@ -41,9 +41,14 @@ class Globals{
         Globals.currentToppingsString = ["Turkey", "Lettuce", "Tomato", "Ham", "Cheese"]
 
 
-        Globals.unCommonToppings = [new Bacon(), new Ranch(), new Mustard(), new Salami()]
+        Globals.unCommonToppings = [new Bacon(), new Ranch(), new Mustard(), new Salami(), new Pickle()]
 
-        Globals.unCommonToppingsString = ["Bacon", "Ranch", "Mustard", "Salami"]
+        Globals.unCommonToppingsString = ["Bacon", "Ranch", "Mustard", "Salami", "Pickle"]
+
+
+        //Globals.rareToppings = [new FriedChicken(), new Grill(), new TomatoSoup()]
+
+
 
         Globals.spinItems = []
 
@@ -58,13 +63,14 @@ class Globals{
         "Bacon":   () => new Bacon(),
         "Ranch":   () => new Ranch(),
         "Mustard": () => new Mustard(),
-        "Salami":  () => new Salami()
+        "Salami":  () => new Salami(),
+        "Pickle": () => new Pickle()
         
     }
 
         
 
-        Globals.currentToppingsCost = {"Turkey": 10, "Lettuce": 10, "Tomato": 10, "Ham": 10, "Cheese": 10, "Bacon": 15, "Ranch": 15, "Mustard": 15, "Salami": 15}
+        Globals.currentToppingsCost = {"Turkey": 10, "Lettuce": 10, "Tomato": 10, "Ham": 10, "Cheese": 10, "Bacon": 15, "Ranch": 15, "Mustard": 15, "Salami": 15, "Pickle": 15}
 
         Globals.descriptionsDict = {
             "Turkey": "Turkey:¢10. ¢5 per spin. Turkey Bacon Ranch: If adjacent to bacon AND ranch, gain ¢55.",
@@ -75,7 +81,8 @@ class Globals{
             "Bacon": "Bacon:¢15. ¢5 per spin.",
             "Ranch": "Ranch:¢15. ¢5 per spin.",
             "Mustard": "Mustard:¢15. $0 per spin. Mustard on the Beat: 1.5x multiplier for adjacent items.",
-            "Salami": "Salami:¢15. ¢2 per spin. Salami Tsunami: +¢2 for every Salami"
+            "Salami": "Salami:¢15. ¢2 per spin. Salami Tsunami: +¢2 for every Salami",
+            "Pickle": "Pickle:¢15. ¢10 per spin."
             
         }
 

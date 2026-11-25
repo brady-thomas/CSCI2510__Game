@@ -2,6 +2,8 @@ class ContinueButtonController extends Component{
 
     start(){
         this.textLabel = GameObjects.find("ContinueTextLabel")
+
+        
         
         this.button = GameObjects.find("ContinueBehaviorButton")
     }
