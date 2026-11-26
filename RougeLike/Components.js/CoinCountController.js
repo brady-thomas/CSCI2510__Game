@@ -117,6 +117,32 @@ class CoinCountController extends Component {
                         }
                     }
 
+                    if (item == "FriedChicken"){
+                        this.cointCount += 10 * mustard
+                        if (adjacentItems.includes("Pickle")){
+                            this.coinCount += 105 * mustard
+                            this.flyingTextList.push("Original Crispy Chicken! +¢105")
+                        }
+                    }
+
+                    if (item == "Grill"){
+                        for (let adj of adjacentItems){
+                            this.cointCount += 10 * mustard
+                            this.flyingTextList.push("Toasted! +¢10")
+                        }
+                    }
+
+
+                    if (item == "CornedBeef"){
+                        this.coinCount += 20 * mustard
+                        if (adjacentItems.includes("Cheese") && adjacentItems.includes("Grill")){
+                            this.coinCount += 175 * mustard
+                            this.flyingTextList.push("Reuben! +¢175")
+                        }
+
+                    }
+
+
                     if (item == "Ham") {
                         this.coinCount += 0 * mustard
                         for (let adj of adjacentItems) {

@@ -7,6 +7,9 @@ class StartScene extends Scene{
 
 
         //this.instantiate(new Mustard(), new Vector2(0, 0))
-
+        //this.instantiate(new Salami(), new Vector2(-100,0))
+        //this.instantiate(new FriedChicken(), new Vector2(0,0))
+        //this.instantiate(new Grill(), new Vector2(0,0))
+        //this.instantiate(new CornedBeef(), new Vector2(0,0))
     }
 }

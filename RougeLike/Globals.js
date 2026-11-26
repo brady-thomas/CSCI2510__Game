@@ -46,7 +46,9 @@ class Globals{
         Globals.unCommonToppingsString = ["Bacon", "Ranch", "Mustard", "Salami", "Pickle"]
 
 
-        //Globals.rareToppings = [new FriedChicken(), new Grill(), new TomatoSoup()]
+        Globals.rareToppings = [new FriedChicken(), new Grill(), new CornedBeef()]
+
+        Globals.rareToppingsString = ["FriedChicken", "Grill", "CornedBeef"]
 
 
 
@@ -64,13 +66,16 @@ class Globals{
         "Ranch":   () => new Ranch(),
         "Mustard": () => new Mustard(),
         "Salami":  () => new Salami(),
-        "Pickle": () => new Pickle()
+        "Pickle": () => new Pickle(),
+        "FriedChicken": () => new FriedChicken(),
+        "Grill": () => new Grill(),
+        "CornedBeef": () => new CornedBeef(),
         
     }
 
         
 
-        Globals.currentToppingsCost = {"Turkey": 10, "Lettuce": 10, "Tomato": 10, "Ham": 10, "Cheese": 10, "Bacon": 15, "Ranch": 15, "Mustard": 15, "Salami": 15, "Pickle": 15}
+        Globals.currentToppingsCost = {"Turkey": 10, "Lettuce": 10, "Tomato": 10, "Ham": 10, "Cheese": 10, "Bacon": 15, "Ranch": 15, "Mustard": 15, "Salami": 15, "Pickle": 15, "FriedChicken": 25, "Grill": 25, "CornedBeef": 25}
 
         Globals.descriptionsDict = {
             "Turkey": "Turkey:¢10. ¢5 per spin. Turkey Bacon Ranch: If adjacent to bacon AND ranch, gain ¢55.",
@@ -81,8 +86,11 @@ class Globals{
             "Bacon": "Bacon:¢15. ¢5 per spin.",
             "Ranch": "Ranch:¢15. ¢5 per spin.",
             "Mustard": "Mustard:¢15. $0 per spin. Mustard on the Beat: 1.5x multiplier for adjacent items.",
-            "Salami": "Salami:¢15. ¢2 per spin. Salami Tsunami: +¢2 for every Salami",
-            "Pickle": "Pickle:¢15. ¢10 per spin."
+            "Salami": "Salami:¢15. ¢2 per spin. Salami Tsunami: +¢2 for every Salami.",
+            "Pickle": "Pickle:¢15. ¢10 per spin.",
+            "FriedChicken": "Fried Chicken:¢25. ¢10 per spin. Original Cripsy Chicken: If adjacent to pickle, gain ¢105.",
+            "Grill": "Grill:¢25. ¢0 per spin. Toasted: gain ¢10 per adjacent item.",
+            "CornedBeef": "Corned Beef:¢25. ¢20 per spin. Reuben: If adjacent to cheese AND grill, gain ¢175.",
             
         }
 

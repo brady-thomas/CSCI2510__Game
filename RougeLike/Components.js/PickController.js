@@ -16,57 +16,64 @@ class PickController extends Component{
         
         
 
-        
-        if (this.rarity == "common" || Globals.day == 1){
-            const randChoice = Math.floor(Math.random() * Globals.currentToppings.length)
-            this.choice = Globals.currentToppings[randChoice]
-            this.choiceString = Globals.currentToppingsString[randChoice]
-            this.choiceDescription = Globals.descriptionsDict[this.choiceString]
-            
-        }
-
-        else if(this.rarity == "uncommon"){
-            const uncommonChoice = Math.floor(Math.random() * Globals.unCommonToppings.length)
-            this.choice = Globals.unCommonToppings[uncommonChoice]
-            this.choiceString = Globals.unCommonToppingsString[uncommonChoice]
-            this.choiceDescription = "Uncommon: " + Globals.descriptionsDict[this.choiceString]
-        }
-        else if (this.rarity == "rare"){
-            
-
-        }
-
-        this.choiceDouble = false
+        this.choiceDouble = true
         this.choiceSelected = false
+
+        //this.rarity = "rare"
+        while (this.choiceDouble){
+            if (this.rarity == "common" || Globals.day == 1){
+                const randChoice = Math.floor(Math.random() * Globals.currentToppings.length)
+                this.choice = Globals.currentToppings[randChoice]
+                this.choiceString = Globals.currentToppingsString[randChoice]
+                this.choiceDescription = Globals.descriptionsDict[this.choiceString]
+                
+            }
+
+            else if(this.rarity == "uncommon"){
+                const uncommonChoice = Math.floor(Math.random() * Globals.unCommonToppings.length)
+                this.choice = Globals.unCommonToppings[uncommonChoice]
+                this.choiceString = Globals.unCommonToppingsString[uncommonChoice]
+                this.choiceDescription = "Uncommon: " + Globals.descriptionsDict[this.choiceString]
+            }
+            else if (this.rarity == "rare"){
+                const rareChoice = Math.floor(Math.random() * Globals.rareToppings.length)
+                this.choice = Globals.rareToppings[rareChoice]
+                this.choiceString = Globals.rareToppingsString[rareChoice]
+                this.choiceDescription = "Rare: " + Globals.descriptionsDict[this.choiceString]
+
+            }
+
+        
+        
 
         //console.log(Globals.day)
 
-        if (!Globals.choiceOnScreen.includes(this.choiceString)){
-            Globals.choiceOnScreen.push(this.choiceString)
-        }
-        else{
+            if (!Globals.choiceOnScreen.includes(this.choiceString)){
+                Globals.choiceOnScreen.push(this.choiceString)
+                this.choiceDouble = false
+            }
+            else{
 
             //console.log("choice double")
-            this.choiceDouble = true
-            
-
+                this.choiceDouble = true
+            }
         }
 
         //console.log(Globals.choiceOnScreen)
 
 
-        while (this.choiceDouble){
-            const newRandom = Math.floor(Math.random() * Globals.currentToppings.length)
-            this.choiceString = Globals.currentToppingsString[newRandom]
-            this.choice = Globals.toppingsFactory[this.choiceString]()
-            this.choiceDescription = Globals.descriptionsDict[this.choiceString]
-            if (!Globals.choiceOnScreen.includes(this.choiceString)){
-                Globals.choiceOnScreen.push(this.choiceString)
-                this.choiceDouble = false
-            }
+        // while (this.choiceDouble){
+        //     const newRandom = Math.floor(Math.random() * Globals.currentToppings.length)
+        //     this.choiceString = Globals.currentToppingsString[newRandom]
+        //     this.choice = Globals.toppingsFactory[this.choiceString]()
+        //     this.choiceDescription = Globals.descriptionsDict[this.choiceString]
+        //     if (!Globals.choiceOnScreen.includes(this.choiceString)){
+        //         Globals.choiceOnScreen.push(this.choiceString)
+        //         this.choiceDouble = false
+        //     }
             
 
-        }
+        // }
 
         
 
