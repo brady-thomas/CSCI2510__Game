@@ -2,11 +2,11 @@ class PickController extends Component{
 
     start(){
 
-        const rarityRandom = Math.random() * (Globals.week + 2)
+        const rarityRandom = Math.random() * (Math.floor(Globals.day / 3.5))
 
         if(rarityRandom > 4)
             this.rarity = "epic"
-        else if(rarityRandom > 2.5)
+        else if(rarityRandom > 2.2)
             this.rarity = "rare"
         else if(rarityRandom > 1.2)
             this.rarity = "uncommon"
@@ -16,7 +16,7 @@ class PickController extends Component{
         
         
 
-        this.choiceDouble = true
+        this.choiceDouble = true    
         this.choiceSelected = false
 
         //this.rarity = "rare"
