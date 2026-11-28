@@ -1,0 +1,110 @@
+<!doctype html> <!-- Tells the browser we are using html 5-->
+<html> <!-- Start the html document-->
+
+<head> <!-- Provide the header (meta) Information-->
+    <title>Game</title> <!-- The title of the html page, as shown in the tab by the browser-->
+
+    <!-- Cascading Style Sheets that define how to render elements in our page-->
+    <style>
+        /* Remove the margins and make sure we never show the scrollbars */
+        * {
+            margin: 0;
+            overflow: hidden;
+        }
+    </style>
+</head>
+
+<body> <!-- The main content in our browser window-->
+    <canvas id="canv"> <!-- The canvas where we will draw our game -->
+
+    </canvas>
+
+    <!-- Include external js files, similar to Python import statements-->
+    <script src="../../engine/Vector2.js"></script>
+    <script src="../../engine/Input.js"></script>
+    <script src="../../engine/Engine.js"></script>
+    <script src="../../engine/Component.js"></script>
+    <script src="../../engine/GameObjects.js"></script>
+    <script src="../../engine/Scene.js"></script>
+    <script src="../../engine/SceneManager.js"></script>
+    <script src="../../engine/Collisions.js"></script>
+    <script src="../../engine/RectGameObject.js"></script>
+
+    <script src="../../engine/Time.js"></script>
+
+    <script src="../../engine/components/Transform.js"></script>
+    <script src="../../engine/components/Polygon.js"></script>
+    <script src="../../engine/components/TextLabel.js"></script>
+    <script src="../../engine/components/Camera.js"></script>
+    <script src="../../engine/components/MultiLineTextLabel.js"></script>
+    <script src="../../engine/components/Collider.js"></script>
+    <script src="../../engine/components/RectTransform.js"></script>
+    <script src="../../engine/components/RigidBody.js"></script>
+    
+
+
+    <!-- Game-Specific Components -->
+    <script src="components/YAYController.js"></script>
+    <script src="components/LanyardController.js"></script>
+    <script src="components/StudentController.js"></script>
+    <script src="components/GoldenTicketController.js"></script>
+    <script src="components/ItemController.js"></script>
+    <script src="components/EvilMusicController.js"></script>
+    <script src="components/GoldenMusicController.js"></script>
+    <script src="components/GoldenPortalController.js"></script>
+    <script src="components/Level02Controller.js"></script>
+    <script src="components/RideController.js"></script>
+    <script src="components/LongBoardController.js"></script>
+    <script src="./components/SquareController.js"></script>
+    <script src="./components/PortalController.js"></script>
+    <script src="./components/TextController.js"></script>
+
+    <!-- Game-specific Game Objects -->
+    <script src="gameObjects/YAYGO.js"></script>
+    <script src="gameObjects/EndText.js"></script>
+    <script src="gameObjects/Lanyard.js"></script>
+    <script src="gameObjects/Student.js"></script>
+    <script src="gameObjects/GoldenTicket.js"></script>
+    <script src="gameObjects/Ham.js"></script>
+    <script src="gameObjects/Hotdog.js"></script>
+    <script src="gameObjects/Mustard.js"></script>
+    <script src="gameObjects/Wine.js"></script>
+    <script src="gameObjects/Snorkle.js"></script>
+    <script src="gameObjects/Donut.js"></script>
+    <script src="gameObjects/GoldenMusic.js"></script>
+    <script src="gameObjects/EvilMusic.js"></script>
+    <script src="gameObjects/Line.js"></script>
+    <script src="gameObjects/GoldenPortal.js"></script>
+    <script src="gameObjects/Level02ControllerGO.js"></script>
+    <script src="gameObjects/RideGO.js"></script>
+    <script src="gameObjects/LongBoard.js"></script>
+    <script src="./gameObjects/SquareGameObject.js"></script>
+    <script src="./gameObjects/WelcomeText.js"></script>
+    <script src="./gameObjects/PortalGameObject.js"></script>
+
+    <!-- Game-specific Scenes -->
+    <script src="scenes/yay.js"></script>
+    <script src="scenes/EndScene.js"></script>
+    <script src="scenes/Golden03.js"></script>
+    <script src="scenes/Golden02.js"></script>
+    <script src="scenes/Golden01.js"></script>
+    <script src="scenes/Level02.js"></script>
+    <script src="scenes/Ride.js"></script>
+    <script src="./scenes/Level01.js"></script>
+    <script src="./scenes/MainScene.js"></script>
+
+    <script src="./Assets.js"></script>
+    <script src="./Globals.js"></script>
+    <script src="./Settings.js"></script>
+
+
+    <!-- Our custom code for our game. In the future, all this code will be in individual js files-->
+    <script>
+        //Start the game engine
+        //Every game we make will need to call this function.
+        Engine.start(MainScene, Settings)
+
+    </script>
+</body>
+
+</html>
