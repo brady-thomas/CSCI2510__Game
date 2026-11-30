@@ -4,12 +4,12 @@ class Globals{
 
         Globals.day = 0
 
-        Globals.week = Globals.day / 7
+        Globals.week = 0
 
 
 
         Globals.gastaLetters = [
-            GastaOne, GastaTwo
+            GastaOne, GastaTwo, GastaThree
         ]
 
         Globals.gastaFees = [150, 350, 800, 2000, 5000, 10000]

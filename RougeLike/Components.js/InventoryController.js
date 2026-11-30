@@ -32,10 +32,10 @@ class InventoryController extends Component{
     update(){
 
 
-        let inventoryText = "Inventory:           "
+        let inventoryText = "Inventory:     "
         for (let item in this.inventoryDict) {
             if (this.inventoryDict[item] != 0) {
-                inventoryText += item + ": " + this.inventoryDict[item] + " "
+                inventoryText += item + ": " + this.inventoryDict[item] + "     "
             }   
         }
         

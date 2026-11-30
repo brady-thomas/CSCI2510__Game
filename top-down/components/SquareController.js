@@ -24,6 +24,9 @@ class SquareController extends Component {
     //If it is, move our character down
     if (Input.keysDown.includes("ArrowDown"))
       this.transform.position.y = this.transform.position.y + Time.deltaTime * this.speed
+    
 
+
+    Camera.main.transform.position = Mathf.lerpVector(Camera.main.transform.position, this.transform.position.clone(), .5)
   }
 }

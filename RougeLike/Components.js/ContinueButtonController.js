@@ -21,7 +21,7 @@ class ContinueButtonController extends Component{
         this.textLabel.transform.scale = new Vector2(1.1, 1.1)
         this.button.transform.scale = new Vector2(1.2, 1.2)
 
-        if (Input.mouseButtonsDown.includes(0)) {
+        if (Input.mouseButtonsDownThisFrame.includes(0)) {
             
             Globals.day++
             
@@ -30,7 +30,9 @@ class ContinueButtonController extends Component{
             }
 
             if (Globals.day % 7 == 0) {
-                SceneManager.loadScene(Globals.gastaLetters[Globals.week + 1])
+                console.log(Globals.week)
+                Globals.week += 1
+                SceneManager.loadScene(Globals.gastaLetters[Globals.week])
             } 
             else {
                 SceneManager.loadScene(PickOne)

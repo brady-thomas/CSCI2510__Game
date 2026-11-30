@@ -1,7 +1,8 @@
 class GastaPayController extends Component{
 
     start(){
-        this.fee = Globals.gastaFees[Globals.week]
+        this.fee = Globals.gastaFees[Globals.week - 1]
+        //console.log(Globals.week)
         this.canPay = Globals.money >= this.fee
         
         this.textLabel = GameObjects.find("PayTextLabel")
@@ -9,11 +10,15 @@ class GastaPayController extends Component{
         this.button = GameObjects.find("PayGastaButton")
 
 
-        if (this.canPay)
+        if (this.canPay){
+            console.log(this.fee)
             this.textLabel.getComponent(TextLabel).text = "Pay ¢" + this.fee
+        }
 
-        else
+        else{
+            console.log(this.fee)
             this.textLabel.getComponent(TextLabel).text = "Gasta Wins"
+        }
     }
  
 
