@@ -14,6 +14,11 @@ class PickOne extends Scene{
 
         //this.instantiate(new Descriptions(), new Vector2(0,0))
 
+        this.instantiate(new SkipButton(), new Vector2(0,-400))
+        const skip = this.instantiate(new ContinueTextLabel(), new Vector2(-15,-393))
+        skip.getComponent(TextLabel).text = "Skip"
+        
+
 
 
 
