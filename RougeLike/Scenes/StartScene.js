@@ -11,5 +11,7 @@ class StartScene extends Scene{
         //this.instantiate(new FriedChicken(), new Vector2(0,0))
         //this.instantiate(new Grill(), new Vector2(0,0))
         //this.instantiate(new CornedBeef(), new Vector2(0,0))
+
+        this.instantiate(new Knuckle(), new Vector2(0,0))
     }
 }
