@@ -72,7 +72,7 @@ class Knuckle extends GameObjects{
         
         // this.addComponent(new Polygon(), {fillStyle:"brown", points:Assets.square})
 
-        this.transform.scale = new Vector2(4,3)
+        this.transform.scale = new Vector2(2.5,2)
 
 
     }

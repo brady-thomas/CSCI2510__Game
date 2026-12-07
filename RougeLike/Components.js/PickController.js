@@ -4,7 +4,7 @@ class PickController extends Component{
 
         const rarityRandom = Math.random() * (Math.floor(Globals.day / 3.5))
 
-        if(rarityRandom > 4)
+        if(rarityRandom > 3.5)
             this.rarity = "epic"
         else if(rarityRandom > 2.2)
             this.rarity = "rare"
@@ -41,6 +41,12 @@ class PickController extends Component{
                 this.choiceString = Globals.rareToppingsString[rareChoice]
                 this.choiceDescription = "Rare: " + Globals.descriptionsDict[this.choiceString]
 
+            }
+            else if (this.rarity == "epic"){
+                const epicChoice = Math.floor(Math.random() * Globals.epicToppings.length)
+                this.choice = Globals.epicToppings[epicChoice]
+                this.choiceString = Globals.epicToppingsString[epicChoice]
+                this.choiceDescription = "Epic: " + Globals.descriptionsDict[this.choiceString]
             }
 
         
@@ -186,11 +192,13 @@ class PickController extends Component{
             
 
             
-            Globals.money -= Globals.currentToppingsCost[this.choiceString]
-            Globals.playerItems[Globals.currentItem] = this.choiceString
-            Globals.currentItem++
+            if(Globals.money - Globals.currentToppingsCost[this.choiceString] >= 0){
+                Globals.money -= Globals.currentToppingsCost[this.choiceString]
+                Globals.playerItems[Globals.currentItem] = this.choiceString
+                Globals.currentItem++
 
-            this.choiceSelected = true
+                this.choiceSelected = true
+            }
 
             
             

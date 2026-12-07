@@ -9,6 +9,7 @@ class CoinCountController extends Component {
 
         this.hasMustard = false
         this.salamiTsunami = 0
+        this.knuckleSandwich = false
         // this.mustardMultiply = 1.5
 
         this.tempArray = []
@@ -183,6 +184,17 @@ class CoinCountController extends Component {
 
                     }
 
+
+                    if (item == "Knuckle"){
+                        if(Math.random() > .85){
+                            this.knuckleSandwich = true
+                            
+                        }
+                        else{
+                            this.coinCount += 400 * mustard
+                        }
+                    }
+
                     if (item == "Salami") {
 
                         this.salamiTsunami += 1
@@ -205,7 +217,17 @@ class CoinCountController extends Component {
                 this.coinCount += 2 * this.salamiTsunami
             }
 
+
+            if(this.knuckleSandwich){
+                this.coinCount = 0
+                Globals.money = 0
+                this.flyingTextList = ["Knuckle Sandwich"]
+            }
+
             this.coinCount = Math.ceil(this.coinCount)
+
+            
+
 
             this.moneySpread = instantiate(new CoinCountText(), this.transform.position.clone())
             this.moneySpread.getComponent(TextLabel).text = "   + ¢" + this.coinCount
