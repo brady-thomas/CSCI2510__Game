@@ -74,6 +74,6 @@ class Knuckle extends GameObjects{
 
         this.transform.scale = new Vector2(2.5,2)
 
-
+        //yes
     }
 }
