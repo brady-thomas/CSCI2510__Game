@@ -2,7 +2,7 @@ class StartTextGameObject extends GameObjects{
     constructor(){
         super("StartText", ["StartText"], "labels")
 
-        this.addComponent(new TextLabel(), {text: "Press To Start", font: "40px Sixtyfour", fillStyle: "white", textAlign: "center"})
+        this.addComponent(new TextLabel(), {text: "Click To Start", font: "30px Sixtyfour", fillStyle: "white", textAlign: "center"})
         
 
 

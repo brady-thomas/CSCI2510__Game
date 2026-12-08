@@ -164,7 +164,7 @@ class PickController extends Component{
             this.choiceClick.getComponent(Polygon).transform.scale = new Vector2(6, 6)
 
         }
-        if (this.choiceString == "Tomato"){
+        if (this.choiceString == "Tomato" || this.choiceString == "MeatBall"){
             this.choiceClick.getComponent(Polygon).transform.scale = new Vector2(3.5, 3.5)
         }
 
@@ -178,7 +178,7 @@ class PickController extends Component{
             if (this.choiceString == "Cheese"){
                 this.choiceClick.getComponent(Polygon).transform.scale = new Vector2(4.5, 4.5)
             }
-            if (this.choiceString == "Tomato"){
+            if (this.choiceString == "Tomato" || this.choiceString == "MeatBall"){
                 this.choiceClick.getComponent(Polygon).transform.scale = new Vector2(2, 2)
             }
 

@@ -50,9 +50,9 @@ class Globals{
 
         Globals.rareToppingsString = ["FriedChicken", "Grill", "CornedBeef"]
 
-        Globals.epicToppings = [new Knuckle()]
+        Globals.epicToppings = [new Knuckle(), new MeatBall()]
 
-        Globals.epicToppingsString = ["Knuckle"]
+        Globals.epicToppingsString = ["Knuckle", "MeatBall"]
 
 
 
@@ -75,12 +75,13 @@ class Globals{
         "Grill": () => new Grill(),
         "CornedBeef": () => new CornedBeef(),
         "Knuckle": () => new Knuckle(),
+        "MeatBall": () => new MeatBall(),
         
     }
 
         
 
-        Globals.currentToppingsCost = {"Turkey": 10, "Lettuce": 10, "Tomato": 10, "Ham": 10, "Cheese": 10, "Bacon": 15, "Ranch": 15, "Mustard": 15, "Salami": 15, "Pickle": 15, "FriedChicken": 25, "Grill": 25, "CornedBeef": 25, "Knuckle": 50}
+        Globals.currentToppingsCost = {"Turkey": 10, "Lettuce": 10, "Tomato": 10, "Ham": 10, "Cheese": 10, "Bacon": 15, "Ranch": 15, "Mustard": 15, "Salami": 15, "Pickle": 15, "FriedChicken": 25, "Grill": 25, "CornedBeef": 25, "Knuckle": 50, "MeatBall": 50}
 
         Globals.descriptionsDict = {
             "Turkey": "Turkey:¢10. ¢5 per spin. Turkey Bacon Ranch: If adjacent to bacon AND ranch, gain ¢55.",
@@ -97,6 +98,7 @@ class Globals{
             "Grill": "Grill:¢25. ¢0 per spin. Toasted: gain ¢10 per adjacent item.",
             "CornedBeef": "Corned Beef:¢25. ¢20 per spin. Reuben: If adjacent to cheese AND grill, gain ¢175.",
             "Knuckle": "Knuckle:¢50. ¢400 per spin. Knuckle Sandwich: 15% chance to bankrupt you.",
+            "MeatBall": "MeatBall:¢50. ¢5 per spin. MeatBall Sub: 10x ¢ per spun Meatball",
             
         }
 

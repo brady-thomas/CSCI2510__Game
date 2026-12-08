@@ -10,6 +10,7 @@ class CoinCountController extends Component {
         this.hasMustard = false
         this.salamiTsunami = 0
         this.knuckleSandwich = false
+        this.meatballCount = 0
         // this.mustardMultiply = 1.5
 
         this.tempArray = []
@@ -108,6 +109,11 @@ class CoinCountController extends Component {
                             this.coinCount += 55 * mustard
                             this.flyingTextList.push("Turkey Bacon Ranch! +¢55")
                         }
+                    }
+
+                    if (item == "MeatBall"){
+                        this.meatballCount += 1
+                        this.flyingTextList.push("MeatBall SUUUUB")
                     }
 
                     if (item == "Tomato") {
@@ -224,7 +230,41 @@ class CoinCountController extends Component {
                 this.flyingTextList = ["Knuckle Sandwich"]
             }
 
+            if (this.meatBallCount != 0){
+                this.coinCount += 5 ** this.meatballCount
+                console.log(5 ** this.meatballCount)
+            }
+
             this.coinCount = Math.ceil(this.coinCount)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
             
 
