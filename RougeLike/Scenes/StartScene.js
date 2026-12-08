@@ -23,5 +23,7 @@ class StartScene extends Scene{
         //this.instantiate(new Knuckle(), new Vector2(0,0))
 
         //this.instantiate(new MeatBall(), new Vector2(0,0))
+
+        //this.instantiate(new RestartButton(), new Vector2(10,10))
     }
 }

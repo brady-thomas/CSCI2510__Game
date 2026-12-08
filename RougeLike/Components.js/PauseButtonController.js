@@ -69,6 +69,8 @@ class PauseButtonController extends Component {
 
                 const greyOut = instantiate(new GreyOut(), new Vector2(0, 0))
 
+                this.restartButton = instantiate(new RestartButton(), new Vector2(0,0))
+
                 // const greyOut = instantiate(new RectGameObject(), new Vector2(0, 0))
                 // greyOut.addComponent(new Polygon(), { fillStyle: "#000000", points: Assets.square })
                 // greyOut.addComponent(new RectTransform())
@@ -81,6 +83,8 @@ class PauseButtonController extends Component {
             else {
                 const greyOut = GameObjects.find("GreyOut") 
                 greyOut.destroy()
+                if (this.restartButton)
+                    this.restartButton.destroy()
             }
             //console.log(greyOut.transform.position)
 

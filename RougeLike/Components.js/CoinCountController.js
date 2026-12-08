@@ -230,7 +230,7 @@ class CoinCountController extends Component {
                 this.flyingTextList = ["Knuckle Sandwich"]
             }
 
-            if (this.meatBallCount != 0){
+            if (this.meatballCount != 0){
                 this.coinCount += 5 ** this.meatballCount
                 console.log(5 ** this.meatballCount)
             }
@@ -313,7 +313,7 @@ class CoinCountController extends Component {
             this.flyingTextTimer -= Time.deltaTime
 
             if (this.flyingTextTimer <= 0) {
-                console.log("flying text")
+                //console.log("flying text")
                 let text = this.flyingTextList[this.flyingTextIndex]
                 let randomVector2 = new Vector2(Math.random() * 700 - 500, Math.random() * 400 - 100)
                 let flyingText = instantiate(new FlyingText(), randomVector2.clone())
