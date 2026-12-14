@@ -6,6 +6,8 @@ class GastaPayController extends Component{
         this.canPay = Globals.money >= this.fee
         
         this.textLabel = GameObjects.find("PayTextLabel")
+        this.gastaLetter = GameObjects.findGameObjectsByType(MultiLineTextLabel)[0]
+        console.log(this.gastaLetter)
         
         this.button = GameObjects.find("PayGastaButton")
 
@@ -16,8 +18,10 @@ class GastaPayController extends Component{
         }
 
         else{
-            console.log(this.fee)
+            //console.log(this.fee)
             this.textLabel.getComponent(TextLabel).text = "Gasta Wins"
+            this.gastaLetter.getComponent(MultiLineTextLabel).text =  "We knew you would succumb to our great powers. " +
+             "Many have failed before you. We're suprised you made it this far.                --- GASTA"
         }
     }
  
@@ -47,7 +51,7 @@ class GastaPayController extends Component{
         if (Input.mouseButtonsDownThisFrame.includes(0))
             if (this.canPay){
                 Globals.money -= this.fee
-                SceneManager.loadScene(PickOne)
+                SceneManager.loadScene(ThrowAway)
                 
             }
 

@@ -9,7 +9,7 @@ class Globals{
 
 
         Globals.gastaLetters = [
-            GastaOne, GastaTwo, GastaThree
+            GastaOne, GastaTwo, GastaThree, GastaFour, FinalGasta,
         ]
 
         Globals.gastaFees = [150, 350, 800, 2000, 5000, 10000]
@@ -34,6 +34,10 @@ class Globals{
 
 
         Globals.choiceOnScreen = []
+
+        Globals.choicesMade = 0
+
+        Globals.itemsRemoved = []
 
         Globals.currentToppings = [new Turkey(), new Lettuce(), new Tomato(), new Ham(), new Cheese()]
 
@@ -60,6 +64,7 @@ class Globals{
 
 
         Globals.toppingsFactory = {
+        "TextLabel": () => new ContinueTextLabel(),
         "Empty":   () => new Empty(),
         "Turkey":  () => new Turkey(),
         "Lettuce": () => new Lettuce(),
@@ -98,8 +103,8 @@ class Globals{
             "Grill": "Grill:¢25. ¢0 per spin. Toasted: gain ¢10 per adjacent item.",
             "CornedBeef": "Corned Beef:¢25. ¢20 per spin. Reuben: If adjacent to cheese AND grill, gain ¢175.",
             "Knuckle": "Knuckle:¢50. ¢400 per spin. Knuckle Sandwich: 15% chance to bankrupt you.",
-            "MeatBall": "MeatBall:¢50. ¢5 per spin. MeatBall Sub: 10x ¢ per spun Meatball",
-            
+            "MeatBall": "MeatBall:¢50. ¢5 per spin. MeatBall Sub: 5x ¢ per spun Meatball",
+    
         }
 
 
