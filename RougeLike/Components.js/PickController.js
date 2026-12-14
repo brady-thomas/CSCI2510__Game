@@ -148,7 +148,7 @@ class PickController extends Component{
 
         // if(Input.keysDownThisFrame.includes("KeyR"))
         //     SceneManager.loadScene(FinalGasta)
-        
+        //console.log(Globals.playerItems)
         
 
 
